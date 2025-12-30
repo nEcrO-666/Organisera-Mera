@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Organisera Mera",
+  "description": "A powerful multimodal tool that extracts, transcribes, and structures data from images, audio, and video files using advanced OCR and generative intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
